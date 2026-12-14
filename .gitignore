@@ -1,0 +1,20 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+!.env.production.example
+
+# Output sementara server development dan cache test
+/.laravel-*-out.txt
+/.laravel-*-err.txt
+/.php*-out.txt
+/.php*-err.txt
+/.tmp-php*-out.txt
+/.tmp-php*-err.txt
+/.vite-*-out.txt
+/.vite-*-err.txt
+/backend/.phpunit.result.cache

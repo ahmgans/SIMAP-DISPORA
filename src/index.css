@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+.laporan-heading {
+  border-bottom: 1px solid #334155;
+  padding-bottom: 4px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.laporan-table th,
+.laporan-table td {
+  border: 1px solid #475569;
+  padding: 5px 6px;
+  vertical-align: top;
+}
+
+.laporan-table th {
+  background: #f1f5f9;
+  text-align: center;
+}
+
+@page {
+  size: A4;
+  margin: 16mm 14mm;
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+  
+  nav, header, aside, .print\:hidden {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+  }
+
+  #root,
+  #root > div,
+  .laporan-root,
+  .laporan-sheet {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .laporan-root {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .laporan-sheet {
+    width: 100% !important;
+    max-width: none !important;
+    color: #000 !important;
+    font-family: Arial, sans-serif;
+  }
+
+  .laporan-section,
+  .laporan-tanda-tangan,
+  .laporan-table tr {
+    break-inside: avoid;
+  }
+
+  .laporan-table {
+    break-inside: auto;
+  }
+
+  .laporan-kop {
+    break-inside: avoid;
+  }
+
+  body:has(.laporan-root) #root > div,
+  body:has(.laporan-root) #root > div > div,
+  body:has(.laporan-root) main,
+  body:has(.laporan-root) main > div {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  body:has(.laporan-root) footer {
+    display: none !important;
+  }
+}

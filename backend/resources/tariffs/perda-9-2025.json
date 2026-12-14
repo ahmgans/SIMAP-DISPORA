@@ -1,0 +1,1972 @@
+{
+  "version": "perda-9-2025-v1",
+  "timezone": "Asia/Jakarta",
+  "facilities": {
+    "hall": "Gedung Olahraga Bima / Sport Hall",
+    "madya": "Stadion Bima Madya",
+    "tenis": "Lapangan Tenis Bima Madya",
+    "renang": "Kolam Renang/Loncat Indah Bima Madya",
+    "utama": "Stadion Bima Utama",
+    "merpati": "Gedung Merpati Putih",
+    "pemuda": "Gedung Pemuda",
+    "bmx": "Venue BMX",
+    "parkir-catherine": "Lapangan Parkir Catherine Surya untuk Kegiatan",
+    "parkir-bima": "Lapangan Parkir Sekitar Stadion Bima untuk Kegiatan",
+    "rarasantang": "Gedung Rarasantang",
+    "pelok": "Lapangan Olahraga Kebon Pelok",
+    "kesenden": "Lapangan Olahraga Kesenden"
+  },
+  "rules": [
+    {
+      "id": "hall-klub-bola-voli-0",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Latihan rutin klub",
+      "sport": "Bola voli",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "14:00"
+      ],
+      "amount": 200000,
+      "unit": "unclear_package",
+      "unit_label": "Seminggu 2 kali, masing-masing 3 jam",
+      "package_terms": "Periode penagihan perlu verifikasi pengelola.",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "needs_verification",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 152,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-klub-bola-voli-1",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Latihan rutin klub",
+      "sport": "Bola voli",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "14:00",
+        "17:00"
+      ],
+      "amount": 300000,
+      "unit": "unclear_package",
+      "unit_label": "Seminggu 2 kali, masing-masing 3 jam",
+      "package_terms": "Periode penagihan perlu verifikasi pengelola.",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "needs_verification",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 152,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-klub-bola-voli-2",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Latihan rutin klub",
+      "sport": "Bola voli",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "17:00",
+        "21:00"
+      ],
+      "amount": 350000,
+      "unit": "unclear_package",
+      "unit_label": "Seminggu 2 kali, masing-masing 3 jam",
+      "package_terms": "Periode penagihan perlu verifikasi pengelola.",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "needs_verification",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 152,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-klub-bola-basket-0",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Latihan rutin klub",
+      "sport": "Bola basket",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "14:00"
+      ],
+      "amount": 200000,
+      "unit": "unclear_package",
+      "unit_label": "Seminggu 2 kali, masing-masing 3 jam",
+      "package_terms": "Periode penagihan perlu verifikasi pengelola.",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "needs_verification",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 152,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-klub-bola-basket-1",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Latihan rutin klub",
+      "sport": "Bola basket",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "14:00",
+        "17:00"
+      ],
+      "amount": 300000,
+      "unit": "unclear_package",
+      "unit_label": "Seminggu 2 kali, masing-masing 3 jam",
+      "package_terms": "Periode penagihan perlu verifikasi pengelola.",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "needs_verification",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 152,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-klub-bola-basket-2",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Latihan rutin klub",
+      "sport": "Bola basket",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "17:00",
+        "21:00"
+      ],
+      "amount": 350000,
+      "unit": "unclear_package",
+      "unit_label": "Seminggu 2 kali, masing-masing 3 jam",
+      "package_terms": "Periode penagihan perlu verifikasi pengelola.",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "needs_verification",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 152,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-klub-bulu-tangkis-0",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Latihan rutin klub",
+      "sport": "Bulu tangkis",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "14:00"
+      ],
+      "amount": 200000,
+      "unit": "unclear_package",
+      "unit_label": "Seminggu 2 kali, masing-masing 3 jam",
+      "package_terms": "Periode penagihan perlu verifikasi pengelola.",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "needs_verification",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 152,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-klub-bulu-tangkis-1",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Latihan rutin klub",
+      "sport": "Bulu tangkis",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "14:00",
+        "17:00"
+      ],
+      "amount": 300000,
+      "unit": "unclear_package",
+      "unit_label": "Seminggu 2 kali, masing-masing 3 jam",
+      "package_terms": "Periode penagihan perlu verifikasi pengelola.",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "needs_verification",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 152,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-klub-bulu-tangkis-2",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Latihan rutin klub",
+      "sport": "Bulu tangkis",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "17:00",
+        "21:00"
+      ],
+      "amount": 350000,
+      "unit": "unclear_package",
+      "unit_label": "Seminggu 2 kali, masing-masing 3 jam",
+      "package_terms": "Periode penagihan perlu verifikasi pengelola.",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "needs_verification",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 152,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-klub-bela-diri-0",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Latihan rutin klub",
+      "sport": "Bela diri",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "14:00"
+      ],
+      "amount": 200000,
+      "unit": "unclear_package",
+      "unit_label": "Seminggu 2 kali, masing-masing 3 jam",
+      "package_terms": "Periode penagihan perlu verifikasi pengelola.",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "needs_verification",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 152,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-klub-bela-diri-1",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Latihan rutin klub",
+      "sport": "Bela diri",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "14:00",
+        "17:00"
+      ],
+      "amount": 300000,
+      "unit": "unclear_package",
+      "unit_label": "Seminggu 2 kali, masing-masing 3 jam",
+      "package_terms": "Periode penagihan perlu verifikasi pengelola.",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "needs_verification",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 152,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-klub-bela-diri-2",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Latihan rutin klub",
+      "sport": "Bela diri",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "17:00",
+        "21:00"
+      ],
+      "amount": 350000,
+      "unit": "unclear_package",
+      "unit_label": "Seminggu 2 kali, masing-masing 3 jam",
+      "package_terms": "Periode penagihan perlu verifikasi pengelola.",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "needs_verification",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-komersial-0",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Penggunaan seluruh gedung",
+      "sport": "Penggunaan seluruh gedung",
+      "category": "Komersial",
+      "commercial": true,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "13:00"
+      ],
+      "amount": 1500000,
+      "unit": "day_window",
+      "unit_label": "Per hari pada rentang waktu terpilih",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-komersial-1",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Penggunaan seluruh gedung",
+      "sport": "Penggunaan seluruh gedung",
+      "category": "Komersial",
+      "commercial": true,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "13:00",
+        "18:00"
+      ],
+      "amount": 1750000,
+      "unit": "day_window",
+      "unit_label": "Per hari pada rentang waktu terpilih",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "hall-komersial-2",
+      "facility_key": "hall",
+      "facility_id": null,
+      "facility_name": "Gedung Olahraga Bima / Sport Hall",
+      "service": "Penggunaan seluruh gedung",
+      "sport": "Penggunaan seluruh gedung",
+      "category": "Komersial",
+      "commercial": true,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "18:00",
+        "21:00"
+      ],
+      "amount": 2000000,
+      "unit": "day_window",
+      "unit_label": "Per hari pada rentang waktu terpilih",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "tenis-klub-0",
+      "facility_key": "tenis",
+      "facility_id": null,
+      "facility_name": "Lapangan Tenis Bima Madya",
+      "service": "Latihan rutin klub",
+      "sport": "Latihan rutin klub",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "08:00",
+        "15:00"
+      ],
+      "amount": 300000,
+      "unit": "court_month",
+      "unit_label": "Per bulan per lapangan",
+      "package_terms": "Seminggu 2 kali, masing-masing 3 jam",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "tenis-klub-1",
+      "facility_key": "tenis",
+      "facility_id": null,
+      "facility_name": "Lapangan Tenis Bima Madya",
+      "service": "Latihan rutin klub",
+      "sport": "Latihan rutin klub",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "15:00",
+        "18:00"
+      ],
+      "amount": 450000,
+      "unit": "court_month",
+      "unit_label": "Per bulan per lapangan",
+      "package_terms": "Seminggu 2 kali, masing-masing 3 jam",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 180
+      },
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "tenis-kejuaraan-0",
+      "facility_key": "tenis",
+      "facility_id": null,
+      "facility_name": "Lapangan Tenis Bima Madya",
+      "service": "Pertandingan kejuaraan",
+      "sport": "Pertandingan kejuaraan",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "13:00"
+      ],
+      "amount": 1000000,
+      "unit": "day_window",
+      "unit_label": "Setengah hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "tenis-kejuaraan-1",
+      "facility_key": "tenis",
+      "facility_id": null,
+      "facility_name": "Lapangan Tenis Bima Madya",
+      "service": "Pertandingan kejuaraan",
+      "sport": "Pertandingan kejuaraan",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "18:00"
+      ],
+      "amount": 2000000,
+      "unit": "day_window",
+      "unit_label": "Satu hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "renang-klub-0",
+      "facility_key": "renang",
+      "facility_id": null,
+      "facility_name": "Kolam Renang/Loncat Indah Bima Madya",
+      "service": "Latihan rutin klub",
+      "sport": "Latihan rutin klub",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "05:00",
+        "17:00"
+      ],
+      "amount": 500000,
+      "unit": "month",
+      "unit_label": "Per klub per bulan",
+      "package_terms": "Seminggu 2 kali, masing-masing 2 jam",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 120
+      },
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "renang-klub-1",
+      "facility_key": "renang",
+      "facility_id": null,
+      "facility_name": "Kolam Renang/Loncat Indah Bima Madya",
+      "service": "Latihan rutin klub",
+      "sport": "Latihan rutin klub",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "17:00",
+        "20:00"
+      ],
+      "amount": 750000,
+      "unit": "month",
+      "unit_label": "Per klub per bulan",
+      "package_terms": "Seminggu 2 kali, masing-masing 2 jam",
+      "frequency": {
+        "weekly": 2,
+        "minutes": 120
+      },
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "renang-insidental-weekday-0",
+      "facility_key": "renang",
+      "facility_id": null,
+      "facility_name": "Kolam Renang/Loncat Indah Bima Madya",
+      "service": "Penggunaan insidental",
+      "sport": "Penggunaan insidental",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "weekday",
+      "time": [
+        "05:00",
+        "18:00"
+      ],
+      "amount": 15000,
+      "unit": "person",
+      "unit_label": "Per orang",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "renang-insidental-weekday-1",
+      "facility_key": "renang",
+      "facility_id": null,
+      "facility_name": "Kolam Renang/Loncat Indah Bima Madya",
+      "service": "Penggunaan insidental",
+      "sport": "Penggunaan insidental",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "weekday",
+      "time": [
+        "18:00",
+        "21:00"
+      ],
+      "amount": 20000,
+      "unit": "person",
+      "unit_label": "Per orang",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "renang-insidental-weekend-0",
+      "facility_key": "renang",
+      "facility_id": null,
+      "facility_name": "Kolam Renang/Loncat Indah Bima Madya",
+      "service": "Penggunaan insidental",
+      "sport": "Penggunaan insidental",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "weekend",
+      "time": [
+        "05:00",
+        "18:00"
+      ],
+      "amount": 20000,
+      "unit": "person",
+      "unit_label": "Per orang",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "renang-insidental-weekend-1",
+      "facility_key": "renang",
+      "facility_id": null,
+      "facility_name": "Kolam Renang/Loncat Indah Bima Madya",
+      "service": "Penggunaan insidental",
+      "sport": "Penggunaan insidental",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "weekend",
+      "time": [
+        "18:00",
+        "21:00"
+      ],
+      "amount": 25000,
+      "unit": "person",
+      "unit_label": "Per orang",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "madya-bola-voli",
+      "facility_key": "madya",
+      "facility_id": "SAR-002",
+      "facility_name": "Stadion Bima Madya",
+      "service": "Bola voli",
+      "sport": "Bola voli",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 150000,
+      "unit": "court_day",
+      "unit_label": "Per lapangan per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "madya-bola-basket",
+      "facility_key": "madya",
+      "facility_id": "SAR-002",
+      "facility_name": "Stadion Bima Madya",
+      "service": "Bola basket",
+      "sport": "Bola basket",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 150000,
+      "unit": "court_day",
+      "unit_label": "Per lapangan per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "madya-sepak-atletik",
+      "facility_key": "madya",
+      "facility_id": "SAR-002",
+      "facility_name": "Stadion Bima Madya",
+      "service": "Sepak bola/atletik",
+      "sport": "Sepak bola/atletik",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 300000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "tenis-2jam-0",
+      "facility_key": "tenis",
+      "facility_id": null,
+      "facility_name": "Lapangan Tenis Bima Madya",
+      "service": "Lapangan tenis",
+      "sport": "Lapangan tenis",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "08:00",
+        "13:00"
+      ],
+      "amount": 200000,
+      "unit": "court_2h",
+      "unit_label": "Per lapangan @2 jam",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "tenis-2jam-1",
+      "facility_key": "tenis",
+      "facility_id": null,
+      "facility_name": "Lapangan Tenis Bima Madya",
+      "service": "Lapangan tenis",
+      "sport": "Lapangan tenis",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "13:00",
+        "16:00"
+      ],
+      "amount": 350000,
+      "unit": "court_2h",
+      "unit_label": "Per lapangan @2 jam",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 153,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "renang-kejuaraan-0",
+      "facility_key": "renang",
+      "facility_id": null,
+      "facility_name": "Kolam Renang/Loncat Indah Bima Madya",
+      "service": "Pertandingan kejuaraan",
+      "sport": "Pertandingan kejuaraan",
+      "category": "Komersial",
+      "commercial": true,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "12:00"
+      ],
+      "amount": 1500000,
+      "unit": "match",
+      "unit_label": "Per pertandingan",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "renang-kejuaraan-1",
+      "facility_key": "renang",
+      "facility_id": null,
+      "facility_name": "Kolam Renang/Loncat Indah Bima Madya",
+      "service": "Pertandingan kejuaraan",
+      "sport": "Pertandingan kejuaraan",
+      "category": "Komersial",
+      "commercial": true,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "12:00",
+        "18:00"
+      ],
+      "amount": 1750000,
+      "unit": "match",
+      "unit_label": "Per pertandingan",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "renang-kejuaraan-2",
+      "facility_key": "renang",
+      "facility_id": null,
+      "facility_name": "Kolam Renang/Loncat Indah Bima Madya",
+      "service": "Pertandingan kejuaraan",
+      "sport": "Pertandingan kejuaraan",
+      "category": "Komersial",
+      "commercial": true,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "18:00",
+        "21:00"
+      ],
+      "amount": 2000000,
+      "unit": "match",
+      "unit_label": "Per pertandingan",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-tiket",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Tiket masuk pertandingan kejuaraan",
+      "sport": "Tiket masuk",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 10000,
+      "unit": "person",
+      "unit_label": "Per orang",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-latihan",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Latihan rutin sepak bola",
+      "sport": "Sepak bola",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 500000,
+      "unit": "month",
+      "unit_label": "Per bulan",
+      "package_terms": "Latihan 2 kali seminggu",
+      "frequency": {
+        "weekly": 2,
+        "minutes": null
+      },
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-persahabatan",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Pertandingan persahabatan",
+      "sport": "Sepak bola",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 750000,
+      "unit": "match_90",
+      "unit_label": "2 × 45 menit",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-kejuaraan-nonkomersial-kota",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Pertandingan kejuaraan sepak bola",
+      "sport": "Sepak bola",
+      "category": "Umum",
+      "commercial": false,
+      "level": "Kota",
+      "day_category": "all",
+      "time": null,
+      "amount": 1000000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-kejuaraan-nonkomersial-provinsi",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Pertandingan kejuaraan sepak bola",
+      "sport": "Sepak bola",
+      "category": "Umum",
+      "commercial": false,
+      "level": "Provinsi",
+      "day_category": "all",
+      "time": null,
+      "amount": 1250000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-kejuaraan-nonkomersial-nasional",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Pertandingan kejuaraan sepak bola",
+      "sport": "Sepak bola",
+      "category": "Umum",
+      "commercial": false,
+      "level": "Nasional",
+      "day_category": "all",
+      "time": null,
+      "amount": 1500000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-kejuaraan-komersial-kota",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Pertandingan kejuaraan sepak bola",
+      "sport": "Sepak bola",
+      "category": "Umum",
+      "commercial": true,
+      "level": "Kota",
+      "day_category": "all",
+      "time": null,
+      "amount": 5000000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-kejuaraan-komersial-provinsi",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Pertandingan kejuaraan sepak bola",
+      "sport": "Sepak bola",
+      "category": "Umum",
+      "commercial": true,
+      "level": "Provinsi",
+      "day_category": "all",
+      "time": null,
+      "amount": 7500000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-kejuaraan-komersial-nasional",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Pertandingan kejuaraan sepak bola",
+      "sport": "Sepak bola",
+      "category": "Umum",
+      "commercial": true,
+      "level": "Nasional",
+      "day_category": "all",
+      "time": null,
+      "amount": 10000000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-atletik-tiket",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Lintasan atletik — tiket perorangan",
+      "sport": "Atletik",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 10000,
+      "unit": "person_day",
+      "unit_label": "Per hari (tiket perorangan)",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-atletik-klub",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Lintasan atletik — klub",
+      "sport": "Atletik",
+      "category": "Klub",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 500000,
+      "unit": "month",
+      "unit_label": "Per bulan",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-atletik-kota",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Pertandingan lintasan atletik",
+      "sport": "Atletik",
+      "category": "Umum",
+      "commercial": null,
+      "level": "Kota",
+      "day_category": "all",
+      "time": null,
+      "amount": 300000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-atletik-provinsi",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Pertandingan lintasan atletik",
+      "sport": "Atletik",
+      "category": "Umum",
+      "commercial": null,
+      "level": "Provinsi",
+      "day_category": "all",
+      "time": null,
+      "amount": 400000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "utama-atletik-nasional",
+      "facility_key": "utama",
+      "facility_id": null,
+      "facility_name": "Stadion Bima Utama",
+      "service": "Pertandingan lintasan atletik",
+      "sport": "Atletik",
+      "category": "Umum",
+      "commercial": null,
+      "level": "Nasional",
+      "day_category": "all",
+      "time": null,
+      "amount": 500000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "merpati-0",
+      "facility_key": "merpati",
+      "facility_id": null,
+      "facility_name": "Gedung Merpati Putih",
+      "service": "Penggunaan gedung",
+      "sport": "Penggunaan gedung",
+      "category": "Umum",
+      "commercial": false,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "13:00"
+      ],
+      "amount": 1000000,
+      "unit": "day_window",
+      "unit_label": "Setengah hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "merpati-1",
+      "facility_key": "merpati",
+      "facility_id": null,
+      "facility_name": "Gedung Merpati Putih",
+      "service": "Penggunaan gedung",
+      "sport": "Penggunaan gedung",
+      "category": "Umum",
+      "commercial": false,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "18:00"
+      ],
+      "amount": 2000000,
+      "unit": "day_window",
+      "unit_label": "Satu hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "merpati-2",
+      "facility_key": "merpati",
+      "facility_id": null,
+      "facility_name": "Gedung Merpati Putih",
+      "service": "Penggunaan gedung",
+      "sport": "Penggunaan gedung",
+      "category": "Umum",
+      "commercial": true,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "13:00"
+      ],
+      "amount": 2000000,
+      "unit": "day_window",
+      "unit_label": "Setengah hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "merpati-3",
+      "facility_key": "merpati",
+      "facility_id": null,
+      "facility_name": "Gedung Merpati Putih",
+      "service": "Penggunaan gedung",
+      "sport": "Penggunaan gedung",
+      "category": "Umum",
+      "commercial": true,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "18:00"
+      ],
+      "amount": 4000000,
+      "unit": "day_window",
+      "unit_label": "Satu hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 154,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "pemuda-0",
+      "facility_key": "pemuda",
+      "facility_id": null,
+      "facility_name": "Gedung Pemuda",
+      "service": "Penggunaan gedung",
+      "sport": "Penggunaan gedung",
+      "category": "Umum",
+      "commercial": false,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "13:00"
+      ],
+      "amount": 1500000,
+      "unit": "day_window",
+      "unit_label": "Setengah hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "pemuda-1",
+      "facility_key": "pemuda",
+      "facility_id": null,
+      "facility_name": "Gedung Pemuda",
+      "service": "Penggunaan gedung",
+      "sport": "Penggunaan gedung",
+      "category": "Umum",
+      "commercial": false,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "18:00"
+      ],
+      "amount": 3000000,
+      "unit": "day_window",
+      "unit_label": "Satu hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "pemuda-2",
+      "facility_key": "pemuda",
+      "facility_id": null,
+      "facility_name": "Gedung Pemuda",
+      "service": "Penggunaan gedung",
+      "sport": "Penggunaan gedung",
+      "category": "Umum",
+      "commercial": true,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "13:00"
+      ],
+      "amount": 2500000,
+      "unit": "day_window",
+      "unit_label": "Setengah hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "pemuda-3",
+      "facility_key": "pemuda",
+      "facility_id": null,
+      "facility_name": "Gedung Pemuda",
+      "service": "Penggunaan gedung",
+      "sport": "Penggunaan gedung",
+      "category": "Umum",
+      "commercial": true,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "07:00",
+        "18:00"
+      ],
+      "amount": 5000000,
+      "unit": "day_window",
+      "unit_label": "Satu hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "bmx-hari",
+      "facility_key": "bmx",
+      "facility_id": null,
+      "facility_name": "Venue BMX",
+      "service": "Penggunaan venue",
+      "sport": "Penggunaan venue",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 1500000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "parkir-catherine-0",
+      "facility_key": "parkir-catherine",
+      "facility_id": null,
+      "facility_name": "Lapangan Parkir Catherine Surya untuk Kegiatan",
+      "service": "Pemakaian tempat untuk kegiatan",
+      "sport": "Pemakaian tempat untuk kegiatan",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "06:00",
+        "13:00"
+      ],
+      "amount": 2000000,
+      "unit": "day_window",
+      "unit_label": "Setengah hari",
+      "package_terms": "Bukan tarif parkir kendaraan",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "parkir-catherine-1",
+      "facility_key": "parkir-catherine",
+      "facility_id": null,
+      "facility_name": "Lapangan Parkir Catherine Surya untuk Kegiatan",
+      "service": "Pemakaian tempat untuk kegiatan",
+      "sport": "Pemakaian tempat untuk kegiatan",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "06:00",
+        "18:00"
+      ],
+      "amount": 4000000,
+      "unit": "day_window",
+      "unit_label": "Satu hari",
+      "package_terms": "Bukan tarif parkir kendaraan",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "parkir-bima-0",
+      "facility_key": "parkir-bima",
+      "facility_id": null,
+      "facility_name": "Lapangan Parkir Sekitar Stadion Bima untuk Kegiatan",
+      "service": "Pemakaian tempat untuk kegiatan",
+      "sport": "Pemakaian tempat untuk kegiatan",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "06:00",
+        "13:00"
+      ],
+      "amount": 4000000,
+      "unit": "day_window",
+      "unit_label": "Setengah hari",
+      "package_terms": "Bukan tarif parkir kendaraan",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "parkir-bima-1",
+      "facility_key": "parkir-bima",
+      "facility_id": null,
+      "facility_name": "Lapangan Parkir Sekitar Stadion Bima untuk Kegiatan",
+      "service": "Pemakaian tempat untuk kegiatan",
+      "sport": "Pemakaian tempat untuk kegiatan",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": [
+        "06:00",
+        "18:00"
+      ],
+      "amount": 10000000,
+      "unit": "day_window",
+      "unit_label": "Satu hari",
+      "package_terms": "Bukan tarif parkir kendaraan",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "rarasantang-0",
+      "facility_key": "rarasantang",
+      "facility_id": null,
+      "facility_name": "Gedung Rarasantang",
+      "service": "Penggunaan gedung",
+      "sport": "Penggunaan gedung",
+      "category": "Umum",
+      "commercial": false,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 300000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "rarasantang-1",
+      "facility_key": "rarasantang",
+      "facility_id": null,
+      "facility_name": "Gedung Rarasantang",
+      "service": "Penggunaan gedung",
+      "sport": "Penggunaan gedung",
+      "category": "Umum",
+      "commercial": true,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 500000,
+      "unit": "day",
+      "unit_label": "Per hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "pelok-12jam",
+      "facility_key": "pelok",
+      "facility_id": null,
+      "facility_name": "Lapangan Olahraga Kebon Pelok",
+      "service": "Penggunaan lapangan",
+      "sport": "Penggunaan lapangan",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 2000000,
+      "unit": "day_12h",
+      "unit_label": "Per 12 jam/hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    },
+    {
+      "id": "kesenden-12jam",
+      "facility_key": "kesenden",
+      "facility_id": null,
+      "facility_name": "Lapangan Olahraga Kesenden",
+      "service": "Penggunaan lapangan",
+      "sport": "Penggunaan lapangan",
+      "category": "Umum",
+      "commercial": null,
+      "level": null,
+      "day_category": "all",
+      "time": null,
+      "amount": 2500000,
+      "unit": "day_12h",
+      "unit_label": "Per 12 jam/hari",
+      "package_terms": "",
+      "frequency": null,
+      "verification_status": "verified_table",
+      "version": "perda-9-2025-v1",
+      "source": {
+        "regulation": "Perda Kota Cirebon Nomor 9 Tahun 2025",
+        "section": "Lampiran II, D. Pelayanan Tempat Olahraga",
+        "page": 155,
+        "url": "https://jdih.cirebonkota.go.id/files/2025pd3222009.pdf"
+      }
+    }
+  ],
+  "bindings": {
+    "SAR-001": {
+      "facility_key": "utama",
+      "expected_names": [
+        "Stadion Bima Utama"
+      ],
+      "evidence": "Koreksi pengguna 2026-09-28: SAR-001 adalah Stadion Bima Utama untuk sepak bola, bukan GOR indoor. Normalisasi melalui migrasi 2026_09_28_000001_normalize_stadion_bima_utama.php.",
+      "rule_ids": [
+        "utama-tiket",
+        "utama-latihan",
+        "utama-persahabatan",
+        "utama-kejuaraan-nonkomersial-kota",
+        "utama-kejuaraan-nonkomersial-provinsi",
+        "utama-kejuaraan-nonkomersial-nasional",
+        "utama-kejuaraan-komersial-kota",
+        "utama-kejuaraan-komersial-provinsi",
+        "utama-kejuaraan-komersial-nasional",
+        "utama-atletik-tiket",
+        "utama-atletik-klub",
+        "utama-atletik-kota",
+        "utama-atletik-provinsi",
+        "utama-atletik-nasional"
+      ]
+    },
+    "SAR-002": {
+      "facility_key": "madya",
+      "expected_names": [
+        "Stadion Bima 2 (Bima Madya)",
+        "Stadion Utama Madya Bima"
+      ],
+      "evidence": "backend/database/migrations/2026_09_22_000002_normalize_stadion_bima_2.php",
+      "rule_ids": [
+        "madya-sepak-atletik",
+        "madya-bola-voli",
+        "madya-bola-basket"
+      ]
+    },
+    "SAR-007": {
+      "facility_key": "hall",
+      "expected_names": ["Gedung Olahraga Bima / Sport Hall"],
+      "evidence": "Fasilitas ditambahkan dari Lampiran II Perda Kota Cirebon Nomor 9 Tahun 2025, halaman 152–153.",
+      "rule_ids": ["hall-klub-bola-voli-0", "hall-klub-bola-voli-1", "hall-klub-bola-voli-2", "hall-klub-bola-basket-0", "hall-klub-bola-basket-1", "hall-klub-bola-basket-2", "hall-klub-bulu-tangkis-0", "hall-klub-bulu-tangkis-1", "hall-klub-bulu-tangkis-2", "hall-klub-bela-diri-0", "hall-klub-bela-diri-1", "hall-klub-bela-diri-2", "hall-komersial-0", "hall-komersial-1", "hall-komersial-2"]
+    },
+    "SAR-008": {
+      "facility_key": "tenis",
+      "expected_names": ["Lapangan Tenis Bima Madya"],
+      "evidence": "Fasilitas ditambahkan dari Lampiran II Perda Kota Cirebon Nomor 9 Tahun 2025, halaman 153.",
+      "rule_ids": ["tenis-klub-0", "tenis-klub-1", "tenis-kejuaraan-0", "tenis-kejuaraan-1", "tenis-2jam-0", "tenis-2jam-1"]
+    },
+    "SAR-009": {
+      "facility_key": "renang",
+      "expected_names": ["Kolam Renang/Loncat Indah Bima Madya"],
+      "evidence": "Fasilitas ditambahkan dari Lampiran II Perda Kota Cirebon Nomor 9 Tahun 2025, halaman 153–154.",
+      "rule_ids": ["renang-klub-0", "renang-klub-1", "renang-insidental-weekday-0", "renang-insidental-weekday-1", "renang-insidental-weekend-0", "renang-insidental-weekend-1", "renang-kejuaraan-0", "renang-kejuaraan-1", "renang-kejuaraan-2"]
+    },
+    "SAR-010": {
+      "facility_key": "merpati",
+      "expected_names": ["Gedung Merpati Putih"],
+      "evidence": "Fasilitas ditambahkan dari Lampiran II Perda Kota Cirebon Nomor 9 Tahun 2025, halaman 154.",
+      "rule_ids": ["merpati-0", "merpati-1", "merpati-2", "merpati-3"]
+    },
+    "SAR-011": {
+      "facility_key": "pemuda",
+      "expected_names": ["Gedung Pemuda"],
+      "evidence": "Fasilitas ditambahkan dari Lampiran II Perda Kota Cirebon Nomor 9 Tahun 2025, halaman 154–155.",
+      "rule_ids": ["pemuda-0", "pemuda-1", "pemuda-2", "pemuda-3"]
+    },
+    "SAR-012": {
+      "facility_key": "bmx",
+      "expected_names": ["Venue BMX"],
+      "evidence": "Fasilitas ditambahkan dari Lampiran II Perda Kota Cirebon Nomor 9 Tahun 2025, halaman 155.",
+      "rule_ids": ["bmx-hari"]
+    },
+    "SAR-013": {
+      "facility_key": "parkir-catherine",
+      "expected_names": ["Lapangan Parkir Catherine Surya untuk Kegiatan"],
+      "evidence": "Fasilitas ditambahkan dari Lampiran II Perda Kota Cirebon Nomor 9 Tahun 2025, halaman 155.",
+      "rule_ids": ["parkir-catherine-0", "parkir-catherine-1"]
+    },
+    "SAR-014": {
+      "facility_key": "parkir-bima",
+      "expected_names": ["Lapangan Parkir Sekitar Stadion Bima untuk Kegiatan"],
+      "evidence": "Fasilitas ditambahkan dari Lampiran II Perda Kota Cirebon Nomor 9 Tahun 2025, halaman 155.",
+      "rule_ids": ["parkir-bima-0", "parkir-bima-1"]
+    },
+    "SAR-015": {
+      "facility_key": "rarasantang",
+      "expected_names": ["Gedung Rarasantang"],
+      "evidence": "Fasilitas ditambahkan dari Lampiran II Perda Kota Cirebon Nomor 9 Tahun 2025, halaman 155.",
+      "rule_ids": ["rarasantang-0", "rarasantang-1"]
+    },
+    "SAR-016": {
+      "facility_key": "pelok",
+      "expected_names": ["Lapangan Olahraga Kebon Pelok"],
+      "evidence": "Fasilitas ditambahkan dari Lampiran II Perda Kota Cirebon Nomor 9 Tahun 2025, halaman 155.",
+      "rule_ids": ["pelok-12jam"]
+    },
+    "SAR-017": {
+      "facility_key": "kesenden",
+      "expected_names": ["Lapangan Olahraga Kesenden"],
+      "evidence": "Fasilitas ditambahkan dari Lampiran II Perda Kota Cirebon Nomor 9 Tahun 2025, halaman 155.",
+      "rule_ids": ["kesenden-12jam"]
+    }
+  },
+  "pending_bindings": {
+    "SAR-003": "Tenis Outdoor Kebonbaru bukan tenis Bima Madya",
+    "SAR-004": "Hall Bulutangkis belum terbukti sama dengan seluruh Sport Hall Bima",
+    "SAR-005": "Kesambi belum terbukti sama dengan Kesenden/Kebon Pelok",
+    "SAR-006": "Catherine Surya belum terbukti sama dengan Kolam Renang Bima Madya"
+  }
+}

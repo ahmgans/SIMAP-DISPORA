@@ -1,0 +1,1376 @@
+{
+  "caborList": {
+    "id_cabor": {
+      "type": "string",
+      "required": true
+    },
+    "nama_cabor": {
+      "type": "string",
+      "required": true
+    },
+    "kategori_olahraga": {
+      "type": "string",
+      "required": true
+    },
+    "induk_organisasi": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "pemudaList": {
+    "id_pemuda": {
+      "type": "string",
+      "required": true
+    },
+    "kode_registrasi": {
+      "type": "string",
+      "required": true
+    },
+    "nama_inisial": {
+      "type": "string",
+      "required": true
+    },
+    "kecamatan": {
+      "type": "string",
+      "required": true
+    },
+    "kelurahan": {
+      "type": "string",
+      "required": true
+    },
+    "kelompok_usia": {
+      "type": "string",
+      "required": true
+    },
+    "jenis_kelamin": {
+      "type": "string",
+      "required": true
+    },
+    "status_aktif": {
+      "type": "string",
+      "required": true
+    },
+    "bidang_minat": {
+      "type": "string",
+      "required": true
+    },
+    "organisasi_komunitas": {
+      "type": "string",
+      "required": true
+    },
+    "status_prestasi": {
+      "type": "string",
+      "required": true
+    },
+    "created_at": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "prestasiList": {
+    "id_prestasi": {
+      "type": "string",
+      "required": true
+    },
+    "id_pemuda": {
+      "type": "string",
+      "required": false
+    },
+    "nama_atlet_pemuda": {
+      "type": "string",
+      "required": true
+    },
+    "kecamatan": {
+      "type": "string",
+      "required": true
+    },
+    "bidang": {
+      "type": "string",
+      "required": true
+    },
+    "nama_prestasi": {
+      "type": "string",
+      "required": true
+    },
+    "kejuaraan_event": {
+      "type": "string",
+      "required": true
+    },
+    "tingkat": {
+      "type": "string",
+      "required": true
+    },
+    "peringkat": {
+      "type": "string",
+      "required": true
+    },
+    "tahun": {
+      "type": "number",
+      "required": true
+    },
+    "cabor_or_kategori": {
+      "type": "string",
+      "required": false
+    },
+    "keterangan": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "kegiatanList": {
+    "bidang_kegiatan": {
+      "type": "string",
+      "required": false
+    },
+    "id_kegiatan": {
+      "type": "string",
+      "required": true
+    },
+    "nama_kegiatan": {
+      "type": "string",
+      "required": true
+    },
+    "bidang_utama": {
+      "type": "string",
+      "required": true
+    },
+    "kategori": {
+      "type": "string",
+      "required": true
+    },
+    "id_cabor": {
+      "type": "string",
+      "required": false
+    },
+    "nama_cabor": {
+      "type": "string",
+      "required": false
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "required": true
+    },
+    "lokasi": {
+      "type": "string",
+      "required": true
+    },
+    "kecamatan": {
+      "type": "string",
+      "required": true
+    },
+    "jumlah_peserta": {
+      "type": "number",
+      "required": true
+    },
+    "jumlah_peserta_pemuda": {
+      "type": "number",
+      "required": true
+    },
+    "jumlah_peserta_perempuan": {
+      "type": "number",
+      "required": false
+    },
+    "jumlah_peserta_laki_laki": {
+      "type": "number",
+      "required": false
+    },
+    "jumlah_atlet": {
+      "type": "number",
+      "required": false
+    },
+    "jumlah_atlet_perempuan": {
+      "type": "number",
+      "required": false
+    },
+    "jumlah_atlet_laki_laki": {
+      "type": "number",
+      "required": false
+    },
+    "kategori_event": {
+      "type": "string",
+      "required": false
+    },
+    "status_kegiatan": {
+      "type": "string",
+      "required": true
+    },
+    "hasil_kegiatan": {
+      "type": "string",
+      "required": true
+    },
+    "anggaran_sumber": {
+      "type": "string",
+      "required": false
+    },
+    "keterangan": {
+      "type": "string",
+      "required": true
+    },
+    "penanggung_jawab": {
+      "type": "string",
+      "required": true
+    },
+    "created_at": {
+      "type": "string",
+      "required": true
+    },
+    "bidang_induk": {
+      "type": "string",
+      "required": false
+    },
+    "klasifikasi_pilar": {
+      "type": "string",
+      "required": false
+    },
+    "kategori_bentuk_kegiatan": {
+      "type": "string",
+      "required": false
+    },
+    "jenis_lokasi": {
+      "type": "string",
+      "required": false
+    },
+    "lokasi_spesifik": {
+      "type": "string",
+      "required": false
+    },
+    "usia_responden": {
+      "type": "number",
+      "required": false
+    },
+    "waktu_input": {
+      "type": "string",
+      "required": false
+    },
+    "user_input": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "kegiatanOlahragaList": {
+    "id_kegiatan_olahraga": {
+      "type": "string",
+      "required": true
+    },
+    "nama_kegiatan": {
+      "type": "string",
+      "required": true
+    },
+    "cabor": {
+      "type": "string",
+      "required": true
+    },
+    "kategori_event": {
+      "type": "string",
+      "required": true
+    },
+    "kecamatan": {
+      "type": "string",
+      "required": true
+    },
+    "lokasi": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal": {
+      "type": "string",
+      "required": true
+    },
+    "jumlah_peserta": {
+      "type": "number",
+      "required": true
+    },
+    "jumlah_peserta_perempuan": {
+      "type": "number",
+      "required": true
+    },
+    "jumlah_peserta_laki_laki": {
+      "type": "number",
+      "required": true
+    },
+    "jumlah_peserta_pemuda": {
+      "type": "number",
+      "required": true
+    },
+    "jumlah_atlet": {
+      "type": "number",
+      "required": true
+    },
+    "jumlah_atlet_perempuan": {
+      "type": "number",
+      "required": true
+    },
+    "jumlah_atlet_laki_laki": {
+      "type": "number",
+      "required": true
+    },
+    "tingkat_kegiatan": {
+      "type": "string",
+      "required": true
+    },
+    "hasil_prestasi": {
+      "type": "string",
+      "required": true
+    },
+    "status": {
+      "type": "string",
+      "required": true
+    },
+    "keterangan": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "monevList": {
+    "id_monev": {
+      "type": "string",
+      "required": true
+    },
+    "periode": {
+      "type": "string",
+      "required": true
+    },
+    "tahun": {
+      "type": "number",
+      "required": true
+    },
+    "semester": {
+      "type": "string",
+      "required": true
+    },
+    "kecamatan": {
+      "type": "string",
+      "required": true
+    },
+    "jumlah_pemuda_terdata": {
+      "type": "number",
+      "required": true
+    },
+    "jumlah_pemuda_aktif": {
+      "type": "number",
+      "required": true
+    },
+    "jumlah_pemuda_berprestasi": {
+      "type": "number",
+      "required": true
+    },
+    "jumlah_organisasi": {
+      "type": "number",
+      "required": false
+    },
+    "bidang_minat_dominan": {
+      "type": "string",
+      "required": true
+    },
+    "jumlah_kegiatan": {
+      "type": "number",
+      "required": false
+    },
+    "tingkat_keaktifan_pct": {
+      "type": "number",
+      "required": true
+    },
+    "temuan_lapangan": {
+      "type": "string",
+      "required": true
+    },
+    "rekomendasi": {
+      "type": "string",
+      "required": false
+    },
+    "rekomendasi_kebijakan": {
+      "type": "string",
+      "required": false
+    },
+    "catatan": {
+      "type": "string",
+      "required": false
+    },
+    "petugas_monev": {
+      "type": "string",
+      "required": true
+    },
+    "created_at": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "dokumentasiList": {
+    "id_dokumentasi": {
+      "type": "string",
+      "required": true
+    },
+    "id_kegiatan": {
+      "type": "string",
+      "required": false
+    },
+    "nama_kegiatan_ref": {
+      "type": "string",
+      "required": true
+    },
+    "tipe_file": {
+      "type": "string",
+      "required": true
+    },
+    "nama_file": {
+      "type": "string",
+      "required": true
+    },
+    "path_file": {
+      "type": "string",
+      "required": true
+    },
+    "ukuran_kb": {
+      "type": "number",
+      "required": true
+    },
+    "caption": {
+      "type": "string",
+      "required": true
+    },
+    "kategori": {
+      "type": "string",
+      "required": true
+    },
+    "uploaded_by": {
+      "type": "string",
+      "required": true
+    },
+    "uploaded_at": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "laporanList": {
+    "id_laporan": {
+      "type": "string",
+      "required": true
+    },
+    "nomor_surat": {
+      "type": "string",
+      "required": true
+    },
+    "judul_laporan": {
+      "type": "string",
+      "required": true
+    },
+    "jenis_laporan": {
+      "type": "string",
+      "required": true
+    },
+    "periode": {
+      "type": "string",
+      "required": true
+    },
+    "tahun": {
+      "type": "number",
+      "required": true
+    },
+    "kecamatan": {
+      "type": "string",
+      "required": false
+    },
+    "dibuat_oleh": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal_generate": {
+      "type": "string",
+      "required": true
+    },
+    "status": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "logList": {
+    "id_log": {
+      "type": "string",
+      "required": true
+    },
+    "id_admin": {
+      "type": "string",
+      "required": true
+    },
+    "nama_admin": {
+      "type": "string",
+      "required": true
+    },
+    "role": {
+      "type": "string",
+      "required": true
+    },
+    "aktivitas": {
+      "type": "string",
+      "required": true
+    },
+    "tabel_target": {
+      "type": "string",
+      "required": true
+    },
+    "id_target": {
+      "type": "string",
+      "required": false
+    },
+    "deskripsi": {
+      "type": "string",
+      "required": true
+    },
+    "waktu": {
+      "type": "string",
+      "required": true
+    },
+    "ip_address": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "suratMasukList": {
+    "id_surat": {
+      "type": "string",
+      "required": true
+    },
+    "nomor_surat": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal_surat": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal_terima": {
+      "type": "string",
+      "required": true
+    },
+    "pengirim": {
+      "type": "string",
+      "required": true
+    },
+    "perihal": {
+      "type": "string",
+      "required": true
+    },
+    "sifat_surat": {
+      "type": "string",
+      "required": false
+    },
+    "sifat": {
+      "type": "string",
+      "required": false
+    },
+    "kategori": {
+      "type": "string",
+      "required": false
+    },
+    "disposisi_kepada": {
+      "type": "string",
+      "required": false
+    },
+    "isi_disposisi": {
+      "type": "string",
+      "required": false
+    },
+    "tujuan_disposisi": {
+      "type": "string",
+      "required": false
+    },
+    "status": {
+      "type": "string",
+      "required": true
+    },
+    "file_surat": {
+      "type": "string",
+      "required": false
+    },
+    "keterangan": {
+      "type": "string",
+      "required": false
+    },
+    "created_at": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "suratKeluarList": {
+    "id_surat": {
+      "type": "string",
+      "required": true
+    },
+    "nomor_surat": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal": {
+      "type": "string",
+      "required": true
+    },
+    "tujuan": {
+      "type": "string",
+      "required": true
+    },
+    "perihal": {
+      "type": "string",
+      "required": true
+    },
+    "penanggung_jawab": {
+      "type": "string",
+      "required": true
+    },
+    "status": {
+      "type": "string",
+      "required": true
+    },
+    "file_surat": {
+      "type": "string",
+      "required": false
+    },
+    "keterangan": {
+      "type": "string",
+      "required": false
+    },
+    "created_at": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "disposisiList": {
+    "id_disposisi": {
+      "type": "string",
+      "required": true
+    },
+    "id_surat": {
+      "type": "string",
+      "required": true
+    },
+    "nomor_surat_ref": {
+      "type": "string",
+      "required": true
+    },
+    "perihal_ref": {
+      "type": "string",
+      "required": true
+    },
+    "dari": {
+      "type": "string",
+      "required": true
+    },
+    "ditujukan_kepada": {
+      "type": "string",
+      "required": true
+    },
+    "instruksi": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal_disposisi": {
+      "type": "string",
+      "required": true
+    },
+    "deadline": {
+      "type": "string",
+      "required": true
+    },
+    "status": {
+      "type": "string",
+      "required": true
+    },
+    "catatan": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "agendaAdministrasiList": {
+    "id_agenda": {
+      "type": "string",
+      "required": true
+    },
+    "nama_agenda": {
+      "type": "string",
+      "required": true
+    },
+    "jenis_agenda": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal": {
+      "type": "string",
+      "required": true
+    },
+    "waktu": {
+      "type": "string",
+      "required": true
+    },
+    "lokasi": {
+      "type": "string",
+      "required": true
+    },
+    "penanggung_jawab": {
+      "type": "string",
+      "required": true
+    },
+    "status": {
+      "type": "string",
+      "required": true
+    },
+    "keterangan": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "dokumenUmumList": {
+    "id_dokumen": {
+      "type": "string",
+      "required": true
+    },
+    "judul": {
+      "type": "string",
+      "required": true
+    },
+    "kategori": {
+      "type": "string",
+      "required": true
+    },
+    "nomor_dokumen": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal": {
+      "type": "string",
+      "required": true
+    },
+    "file_nama": {
+      "type": "string",
+      "required": true
+    },
+    "ukuran_kb": {
+      "type": "number",
+      "required": true
+    },
+    "uploaded_by": {
+      "type": "string",
+      "required": true
+    },
+    "keterangan": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "cutiList": {
+    "id_cuti": {
+      "type": "string",
+      "required": true
+    },
+    "id_pegawai": {
+      "type": "string",
+      "required": true
+    },
+    "nama_pegawai": {
+      "type": "string",
+      "required": true
+    },
+    "jenis": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "required": true
+    },
+    "lama_hari": {
+      "type": "number",
+      "required": true
+    },
+    "alasan": {
+      "type": "string",
+      "required": true
+    },
+    "status": {
+      "type": "string",
+      "required": true
+    },
+    "file_pendukung": {
+      "type": "string",
+      "required": false
+    },
+    "verified_by": {
+      "type": "string",
+      "required": false
+    },
+    "verified_at": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "suratTugasList": {
+    "id_surat_tugas": {
+      "type": "string",
+      "required": true
+    },
+    "nomor_surat": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal": {
+      "type": "string",
+      "required": false
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "required": false
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "required": false
+    },
+    "pegawai_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "required": false
+    },
+    "nama_pegawai_list": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "required": false
+    },
+    "pegawai_ditugaskan": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "required": false
+    },
+    "tujuan": {
+      "type": "string",
+      "required": true
+    },
+    "kegiatan": {
+      "type": "string",
+      "required": false
+    },
+    "maksud_tugas": {
+      "type": "string",
+      "required": false
+    },
+    "lokasi": {
+      "type": "string",
+      "required": false
+    },
+    "anggaran_pembebanan": {
+      "type": "string",
+      "required": false
+    },
+    "status": {
+      "type": "string",
+      "required": true
+    },
+    "file_surat": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "pelatihanList": {
+    "id_pelatihan": {
+      "type": "string",
+      "required": true
+    },
+    "nama_pelatihan": {
+      "type": "string",
+      "required": true
+    },
+    "id_pegawai": {
+      "type": "string",
+      "required": true
+    },
+    "nama_pegawai": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal": {
+      "type": "string",
+      "required": false
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "required": false
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "required": false
+    },
+    "jumlah_jam_jp": {
+      "type": "number",
+      "required": false
+    },
+    "nomor_sertifikat": {
+      "type": "string",
+      "required": false
+    },
+    "penyelenggara": {
+      "type": "string",
+      "required": true
+    },
+    "hasil": {
+      "type": "string",
+      "required": true
+    },
+    "sertifikat_url": {
+      "type": "string",
+      "required": false
+    },
+    "keterangan": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "bmdList": {
+    "id_bmd": {
+      "type": "string",
+      "required": true
+    },
+    "nup": {
+      "type": "string",
+      "required": false
+    },
+    "kode_barang": {
+      "type": "string",
+      "required": true
+    },
+    "nama_barang": {
+      "type": "string",
+      "required": true
+    },
+    "kategori": {
+      "type": "string",
+      "required": true
+    },
+    "merk_tipe": {
+      "type": "string",
+      "required": true
+    },
+    "tahun_perolehan": {
+      "type": "number",
+      "required": true
+    },
+    "nilai_perolehan": {
+      "type": "number",
+      "required": true
+    },
+    "lokasi": {
+      "type": "string",
+      "required": true
+    },
+    "penanggung_jawab": {
+      "type": "string",
+      "required": true
+    },
+    "kondisi": {
+      "type": "string",
+      "required": true
+    },
+    "status": {
+      "type": "string",
+      "required": true
+    },
+    "keterangan": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "mutasiBMDList": {
+    "id_mutasi": {
+      "type": "string",
+      "required": true
+    },
+    "id_bmd": {
+      "type": "string",
+      "required": true
+    },
+    "nama_barang": {
+      "type": "string",
+      "required": true
+    },
+    "jenis_mutasi": {
+      "type": "string",
+      "required": true
+    },
+    "lokasi_lama": {
+      "type": "string",
+      "required": true
+    },
+    "lokasi_baru": {
+      "type": "string",
+      "required": true
+    },
+    "pj_lama": {
+      "type": "string",
+      "required": true
+    },
+    "pj_baru": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal": {
+      "type": "string",
+      "required": true
+    },
+    "keterangan": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "pemeliharaanBMDList": {
+    "id_pemeliharaan": {
+      "type": "string",
+      "required": true
+    },
+    "id_bmd": {
+      "type": "string",
+      "required": true
+    },
+    "nama_barang": {
+      "type": "string",
+      "required": true
+    },
+    "jenis_pemeliharaan": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal": {
+      "type": "string",
+      "required": true
+    },
+    "pelaksana": {
+      "type": "string",
+      "required": true
+    },
+    "biaya": {
+      "type": "number",
+      "required": true
+    },
+    "status": {
+      "type": "string",
+      "required": true
+    },
+    "hasil": {
+      "type": "string",
+      "required": true
+    },
+    "dokumentasi": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "inventarisasiBMDList": {
+    "id_inventaris": {
+      "type": "string",
+      "required": true
+    },
+    "id_bmd": {
+      "type": "string",
+      "required": true
+    },
+    "nama_barang": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal_pemeriksaan": {
+      "type": "string",
+      "required": true
+    },
+    "petugas": {
+      "type": "string",
+      "required": true
+    },
+    "kondisi_aktual": {
+      "type": "string",
+      "required": true
+    },
+    "hasil_pemeriksaan": {
+      "type": "string",
+      "required": true
+    },
+    "keterangan": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "programList": {
+    "id_program": {
+      "type": "string",
+      "required": true
+    },
+    "kode_program": {
+      "type": "string",
+      "required": false
+    },
+    "nama_program": {
+      "type": "string",
+      "required": true
+    },
+    "tahun": {
+      "type": "number",
+      "required": true
+    },
+    "penanggung_jawab": {
+      "type": "string",
+      "required": true
+    },
+    "sasaran": {
+      "type": "string",
+      "required": true
+    },
+    "deskripsi": {
+      "type": "string",
+      "required": true
+    },
+    "indikator": {
+      "type": "string",
+      "required": true
+    },
+    "target": {
+      "type": "number",
+      "required": true
+    },
+    "satuan": {
+      "type": "string",
+      "required": true
+    },
+    "realisasi": {
+      "type": "number",
+      "required": true
+    },
+    "status": {
+      "type": "string",
+      "required": true
+    },
+    "anggaran_pagu": {
+      "type": "number",
+      "required": false
+    },
+    "kegiatan_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "required": false
+    },
+    "indikator_kinerja": {
+      "type": "string",
+      "required": false
+    },
+    "target_kinerja": {
+      "type": "string",
+      "required": false
+    },
+    "capaian_persen": {
+      "type": "number",
+      "required": false
+    }
+  },
+  "targetProgramList": {
+    "id_target": {
+      "type": "string",
+      "required": true
+    },
+    "id_program": {
+      "type": "string",
+      "required": true
+    },
+    "nama_program": {
+      "type": "string",
+      "required": true
+    },
+    "indikator": {
+      "type": "string",
+      "required": true
+    },
+    "target": {
+      "type": "number",
+      "required": true
+    },
+    "satuan": {
+      "type": "string",
+      "required": true
+    },
+    "periode": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "anggaranList": {
+    "id_anggaran": {
+      "type": "string",
+      "required": true
+    },
+    "kode_rekening": {
+      "type": "string",
+      "required": false
+    },
+    "tahun": {
+      "type": "number",
+      "required": true
+    },
+    "id_program": {
+      "type": "string",
+      "required": true
+    },
+    "nama_program": {
+      "type": "string",
+      "required": true
+    },
+    "kegiatan": {
+      "type": "string",
+      "required": true
+    },
+    "sumber_dana": {
+      "type": "string",
+      "required": true
+    },
+    "pagu": {
+      "type": "number",
+      "required": true
+    },
+    "realisasi": {
+      "type": "number",
+      "required": true
+    },
+    "keterangan": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "realisasiKeuanganList": {
+    "id_realisasi": {
+      "type": "string",
+      "required": true
+    },
+    "id_anggaran": {
+      "type": "string",
+      "required": true
+    },
+    "nama_program": {
+      "type": "string",
+      "required": true
+    },
+    "kegiatan": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal": {
+      "type": "string",
+      "required": true
+    },
+    "nilai_realisasi": {
+      "type": "number",
+      "required": true
+    },
+    "keterangan": {
+      "type": "string",
+      "required": true
+    },
+    "dokumen": {
+      "type": "string",
+      "required": false
+    },
+    "nomor_sp2d": {
+      "type": "string",
+      "required": false
+    },
+    "penerima": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "pemeliharaanSaranaList": {
+    "id_pemeliharaan": {
+      "type": "string",
+      "required": true
+    },
+    "id_sarana": {
+      "type": "string",
+      "required": true
+    },
+    "nama_sarana": {
+      "type": "string",
+      "required": true
+    },
+    "jenis_kerusakan": {
+      "type": "string",
+      "required": false
+    },
+    "jenis_perawatan": {
+      "type": "string",
+      "required": false
+    },
+    "tanggal_laporan": {
+      "type": "string",
+      "required": false
+    },
+    "tanggal_lapor": {
+      "type": "string",
+      "required": false
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "required": false
+    },
+    "tindakan": {
+      "type": "string",
+      "required": false
+    },
+    "biaya": {
+      "type": "number",
+      "required": false
+    },
+    "pelaksana": {
+      "type": "string",
+      "required": false
+    },
+    "catatan": {
+      "type": "string",
+      "required": false
+    },
+    "status": {
+      "type": "string",
+      "required": true
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "required": false
+    },
+    "dokumentasi": {
+      "type": "string",
+      "required": false
+    }
+  },
+  "thresholds": {
+    "keaktifanTinggi": {
+      "type": "number",
+      "required": true
+    },
+    "keaktifanSedang": {
+      "type": "number",
+      "required": true
+    },
+    "partisipasiTinggi": {
+      "type": "number",
+      "required": true
+    },
+    "partisipasiSedang": {
+      "type": "number",
+      "required": true
+    }
+  }
+}
